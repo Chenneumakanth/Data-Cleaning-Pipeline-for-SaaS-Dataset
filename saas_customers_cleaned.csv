@@ -1,0 +1,8 @@
+customer_id,name,signup_date,plan,monthly_fee,usage_hours
+101,Rahul sharma,2023-01-10,Pro,49.99,120
+102,Meena nair,2023-02-15,Basic,19.99,45
+103,Unknown Customer,2023-01-03,Pro,49.0,88
+104,A. kumar,2023-04-15,Enterprise,99.99,0
+105,David,2023-05-10,Pro,49.99,0
+106,Priya,2023-05-20,Unknown,49.99,200
+109,Sharma,2025-06-18,Enterprise,36.0,23
